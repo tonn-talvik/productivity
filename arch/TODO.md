@@ -1,5 +1,6 @@
 # To Do
 
+- 65% kbd, map ` to AltGr+' and ~ to AltGr+Shift+' ? Or Shift+Esc?
 - fbgrab
 - emailing
   - pager, shortcuts
@@ -7,12 +8,14 @@
   - change dir config
   - w3m, lynx in mailcap
     - links inside neomutt+w3m, urllinks?
+  - aerc
+    - looks promising
+    - needs theme tuning
 - feedreader (newsboad, newsraft, feedr, bulletty, eilmeldung, ...)
 - LUKS
 - is yazi useful; for what?
 - ll ordering of hidden files
 - bashing
-  - fingerprint of ssh
 - zsh investigations
   - completion n-depth
 - ssh from win (pwsh, putty, ...) and other linux
@@ -26,6 +29,7 @@
   - md-tui, Rust and can follow links, needs themeing?
 - Rust seems cool
   - are all those binaries huge self-contained worlds?
+- chess-tui stockfish
 - can we get rid of Python
   - some tools relying on Python: git-filter-repo
   - python pip env? 
