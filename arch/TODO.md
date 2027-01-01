@@ -23,6 +23,7 @@
   - Ubuntu terminal: some nerdfont glyphs missing by default, colors of Ubuntu theme, tmux weird latte statusbar?,  
 - lazygit latte theme (highlight seems off when staging added/not-added)?
 - vi Esc delay, lazygit delay
+- tmux ctrl+b and CLI move backwards conflict! Ctrl+space?
 - markdown
   - glow, cannot follow links
   - md-tui, Rust and can follow links, needs themeing?
