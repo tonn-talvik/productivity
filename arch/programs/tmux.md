@@ -6,6 +6,11 @@ so colours need fine tuning.
 ## `~/.config/tmux/tmux.conf`
 
 ```conf
+# Use Ctrl+Space as prefix key
+unbind C-b
+set -g prefix C-Space
+bind C-space send-prefix
+
 # Enable vi keybindings
 setw -g mode-keys vi
 
