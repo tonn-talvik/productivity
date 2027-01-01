@@ -1,6 +1,5 @@
 # To Do
 
-- 65% kbd, map ` to AltGr+' and ~ to AltGr+Shift+' ? Or Shift+Esc?
 - fbgrab
 - emailing
   - pager, shortcuts

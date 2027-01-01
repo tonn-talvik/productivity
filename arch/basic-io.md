@@ -3,14 +3,19 @@
 ## Keyboard input
 
 - Assuming normal physical Qwerty layout keyboard.
+- Map CapsLock to BackSpace.
 - Expected AltGr layer of Dvorak keys:
-  - a -> ä
-  - o -> õ
-  - e -> ö
-  - u -> ü
-  - s -> š
-  - z -> ž
-  - 4 -> €
+  - Estonian Dvorak:
+    - a -> ä
+    - o -> õ
+    - e -> ö
+    - u -> ü
+    - s -> š
+    - z -> ž
+  - Non-standard:
+    - 4 -> €
+    - ' -> `
+    - " -> ~
 
 ### `/usr/share/kbd/keymaps/i386/dvorak/et-dvorak.map.gz`
 
@@ -20,6 +25,8 @@ Create custom `et-dvorak.map` file, then gzip it.
 include "/usr/share/kbd/keymaps/i386/dvorak/dvorak.map.gz"
 
 keymaps 0-6,8-9,12
+
+keycode 58 = BackSpace
 
 altgr keycode 30 = +adiaeresis
 shift altgr keycode 30 = +Adiaeresis
@@ -36,6 +43,9 @@ altgr keycode 53 = +zcaron
 shift altgr keycode 53 = +Zcaron
 
 altgr keycode 5 = euro
+
+altgr keycode 16 = grave
+shift altgr keycode 16 = tilde
 ```
 
 Can be tested with `loadkeys et-dvorak` (or full path to gz).
